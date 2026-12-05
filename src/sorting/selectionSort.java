@@ -1,3 +1,5 @@
+package sorting;
+
 public class selectionSort {
      public static int findMinIndex(int[] a) {
             if (a == null || a.length == 0) {
@@ -34,7 +36,7 @@ public class selectionSort {
     static void swap(int[] a, int i, int j) {
          int temp = a[i];
          a[i] = a[j];
-         a[i] = temp;
+         a[j] = temp;
     }
 
 
@@ -52,6 +54,9 @@ public class selectionSort {
               a [ jack ] = temp;
          }
     }
+
+    //  Selection Sort is alwaysmΘ(n2) because its two nested loops
+    //  always scan the entire remaining array, even if it is already sorted.
 }
 
 

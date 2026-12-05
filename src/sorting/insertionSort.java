@@ -1,3 +1,5 @@
+package sorting;
+
 public class insertionSort {
 
     void move(int[] a, int k) {
@@ -31,7 +33,7 @@ public class insertionSort {
         }
         // Once the loop stops, q is the exact sorted slot where temp belongs
         a[q] = temp;                 // Drop the saved value into slot q
-        }
+    }
 
 
     void insertionSort(int[] a) {
@@ -53,4 +55,9 @@ public class insertionSort {
             a[jack] = temp;                  // Drop the saved value into slot jack
         }
     }
-    }
+    // Insertion Sort is O(n) in the best case (when the array is already sorted and no shifting is needed)
+    // and O(n^2) in the worst case (when the array is reversed and every item must shift all the way left)
+
+
+
+}
