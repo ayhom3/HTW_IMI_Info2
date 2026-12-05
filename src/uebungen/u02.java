@@ -2,7 +2,7 @@ package uebungen;
 
 public class u02 {
     // 2-1 InsertionSort Backwards
-    void insertionSortBackwards(int[] a) {
+    public static void insertionSortBackwards(int[] a) {
         for (int king = a.length - 2; king >= 0; king--) {
             int jack = king;
             int temp = a[jack];
@@ -16,7 +16,7 @@ public class u02 {
     }
 
     // 2-2 Median
-    double findMedian(int[] a) {
+    public static double findMedian(int[] a) {
         for (int king = a.length - 2; king >= 0; king--) {
             int jack = king;
             int temp = a[jack];
